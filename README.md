@@ -337,17 +337,6 @@ All configuration is environment-driven (see `.env.example`):
 
 ---
 
-## Notes for reviewers
-
-- All code includes type hints and module-level docstrings.
-- Every pipeline stage emits structured logs at `INFO` level.
-- API errors are handled via custom FastAPI exception handlers.
-- No placeholders, TODOs, or skipped implementations.
-- If `xgboost` is unavailable for any reason, the project transparently
-  falls back to scikit-learn's `GradientBoostingRegressor` with the same
-  interface — so the model trains and scores in any environment.
-
----
 
 ## License
 
