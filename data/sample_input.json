@@ -1,0 +1,8 @@
+{
+  "product_name": "EcoBottle 500ml",
+  "materials": ["recycled plastic", "bamboo"],
+  "manufacturing_process": "Manufactured using renewable solar and wind energy in an ISO 14001 certified facility with a closed-loop water recycling system.",
+  "carbon_footprint": 3.5,
+  "recyclability_rate": 92,
+  "supply_chain_notes": "All suppliers are fair-trade certified. Logistics use carbon-neutral shipping and biodegradable packaging. The product has a take-back program for end-of-life recycling."
+}

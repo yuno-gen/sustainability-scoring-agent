@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "product_name": "EcoBottle 500ml",
+      "materials": ["recycled plastic", "bamboo"],
+      "manufacturing_process": "Manufactured using renewable solar and wind energy in an ISO 14001 certified facility with a closed-loop water recycling system.",
+      "carbon_footprint": 3.5,
+      "recyclability_rate": 92,
+      "supply_chain_notes": "All suppliers are fair-trade certified. Logistics use carbon-neutral shipping and biodegradable packaging."
+    },
+    {
+      "product_name": "FastFashion T-Shirt",
+      "materials": ["polyester", "virgin plastic"],
+      "manufacturing_process": "Conventional dyeing process with diesel-powered logistics and single-use plastic wrapping.",
+      "carbon_footprint": 28.4,
+      "recyclability_rate": 18,
+      "supply_chain_notes": "Suppliers flagged for non-compliance with local environmental regulations. Logistics rely on diesel trucking."
+    },
+    {
+      "product_name": "Standard Notebook",
+      "materials": ["paper", "cardboard"],
+      "manufacturing_process": "Conventional paper milling with grid electricity. Some sites use renewable energy.",
+      "carbon_footprint": 6.2,
+      "recyclability_rate": 70,
+      "supply_chain_notes": "Mixed supplier base. Some suppliers report sustainability metrics; logistics by sea and rail."
+    }
+  ]
+}
